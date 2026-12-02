@@ -8,7 +8,7 @@ window.SITE = {
   title: "AI Agents | Educational Technology | Computer Vision & ML",
   tagline: "AI agents, educational technology, computer vision, and machine learning.",
   photo: "Pictures/Profile.jpg",
-  email: "191265@icp.edu.cn",
+  email: "191265@icp.edu.pk",
   alternateEmail: "captaninam@gmail.com",
   phone: "+86 188 1303 5892", // To hide this publicly, set phone: ""
   location: "Beijing, China ",
