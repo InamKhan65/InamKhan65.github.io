@@ -8,8 +8,8 @@ window.SITE = {
   title: "AI Agents | Educational Technology | Computer Vision & ML",
   tagline: "AI agents, educational technology, computer vision, and machine learning.",
   photo: "Pictures/Profile.jpg",
-  email: "inamkhan@bit.edu.cn",
-  alternateEmail: "191265@icp.edu.pk",
+  email: "191265@icp.edu.cn",
+  alternateEmail: "captaninam@gmail.com",
   phone: "+86 188 1303 5892", // To hide this publicly, set phone: ""
   location: "Beijing, China ",
   cv: "assets/INAM ULLAH CV.pdf",
@@ -65,10 +65,10 @@ window.SITE = {
         period:"Aug 2026 – Present",
         title:"Graduate Research Assistant",
         place:"Beijing Institute of Technology · Beijing, China",
-        details:"Currently working on AI-powered tutoring agents and intelligent educational systems. Developing LLM-based agents to support personalized learning, explain engineering concepts, and guide students through step-by-step problem-solving."
+        details:"Currently working as Graduate Research Assistant at BIT on AI-powered tutoring agents and intelligent educational systems. Developing LLM-based agents to support personalized learning, explain engineering concepts, and guide students through step-by-step problem-solving."
     },
     {
-        period:"Sep 2024 – Present",
+        period:"Sep 2024 – July 2026",
         title:"Research Assistant",
         place:"Beijing Institute of Technology · Beijing, China",
         details:"Project 2: AI-Based Real-Time Customer Support Agent.\nProject 1: Real-Time Pedestrian Detection and Tracking for Retail Video Analytics Using YOLOv11."
