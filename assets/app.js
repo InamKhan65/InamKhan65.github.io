@@ -73,7 +73,7 @@ function init(){
   let cv=$('cv-link');
   if(D.cvAvailable){
     cv.href=D.cv;
-    cv.setAttribute('download','Inam_Ullah_CV.pdf');
+    cv.setAttribute('download','INAM ULLAH CV.pdf');
   }else{
     cv.removeAttribute('href');
     cv.removeAttribute('download');
