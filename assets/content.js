@@ -61,37 +61,31 @@ window.SITE = {
   }
 ],
   experience: [
-   {
-      period:"Aug 2026 – Present",
-      title:"Graduate Research Assistant",
-      place:"Beijing Institute of Technology · Beijing, China",
-      details:"Currently working on AI-powered tutoring agents and intelligent educational systems. Developing LLM-based agents to support personalized learning, explain engineering concepts, and guide students through step-by-step problem-solving."},
-    {  
-    period:"Sep 2024 – Present",
-    title:"Research Assistant",
-    place:"Beijing Institute of Technology · Beijing, China",
-    details:"Project 2: AI-Based Real-Time Customer Support Agent.\nProject 1: Real-Time Pedestrian Detection and Tracking for Retail Video Analytics Using YOLOv11."
-},
-{
-    period: "Nov 2023 – Jul 2024",
-    title: "Unity Developer",
-    place: "MK Techsol (Private) Limited · Islamabad, Pakistan",
-    details: "Project: ABC Explorer – An Interactive Educational Application for Beginners."
-},
-{
-    period: "Jan 2023 – Nov 2023",
-    title: "Research Intern",
-    place: "Smart Technology Lab, Islamia College University Peshawar · Pakistan",
-    details: "Worked on CNN-based facial emotion recognition and developed EasyMath, an augmented reality application for interactive mathematics learning. Tested recognition accuracy, system reliability, and interactive AI/AR applications."
-}
-  ],
-  skillGroups: [
-    {title:"Programming",items:["Python","C++","Java","C#"]},
-    {title:"Deep Learning",items:["PyTorch","TensorFlow","Keras","Scikit-learn","CNNs","YOLOv11","Transformers"]},
-    {title:"Computer Vision & NLP",items:["OpenCV","Hugging Face Transformers","LangChain","OpenAI API","RAG"]},
-    {title:"Data & Experimentation",items:["NumPy","Pandas","Matplotlib","SciPy","Data preprocessing","Model evaluation"]},
-    {title:"Developer Tools",items:["Git","GitHub","Jupyter Notebook","Linux","Visual Studio Code","ONNX (basic exposure)"]}
-  ],
+    {
+        period:"Aug 2026 – Present",
+        title:"Graduate Research Assistant",
+        place:"Beijing Institute of Technology · Beijing, China",
+        details:"Currently working on AI-powered tutoring agents and intelligent educational systems. Developing LLM-based agents to support personalized learning, explain engineering concepts, and guide students through step-by-step problem-solving."
+    },
+    {
+        period:"Sep 2024 – Present",
+        title:"Research Assistant",
+        place:"Beijing Institute of Technology · Beijing, China",
+        details:"Project 2: AI-Based Real-Time Customer Support Agent.\nProject 1: Real-Time Pedestrian Detection and Tracking for Retail Video Analytics Using YOLOv11."
+    },
+    {
+        period:"Nov 2023 – Jul 2024",
+        title:"Unity Developer",
+        place:"MK Techsol (Private) Limited · Islamabad, Pakistan",
+        details:"Project: ABC Explorer – An Interactive Educational Application for Beginners."
+    },
+    {
+        period:"Jan 2023 – Nov 2023",
+        title:"Research Intern",
+        place:"Smart Technology Lab, Islamia College University Peshawar · Pakistan",
+        details:"Worked on CNN-based facial emotion recognition and developed EasyMath, an augmented reality application for interactive mathematics learning. Tested recognition accuracy, system reliability, and interactive AI/AR applications."
+    }
+],
 
   // All six research projects from the CV are shown in the PROJECTS navigation tab.
   projects: [
