@@ -87,6 +87,16 @@ window.SITE = {
     }
 ],
 
+   
+skillGroups: [
+    {title:"Programming",items:["Python","C++","Java","C#"]},
+    {title:"Deep Learning",items:["PyTorch","TensorFlow","Keras","Scikit-learn","CNNs","YOLOv11","Transformers"]},
+    {title:"Computer Vision & NLP",items:["OpenCV","Hugging Face Transformers","LangChain","OpenAI API","RAG"]},
+    {title:"Data & Experimentation",items:["NumPy","Pandas","Matplotlib","SciPy","Data preprocessing","Model evaluation"]},
+    {title:"Developer Tools",items:["Git","GitHub","Jupyter Notebook","Linux","Visual Studio Code","ONNX (basic exposure)"]}
+],
+
+
   // All six research projects from the CV are shown in the PROJECTS navigation tab.
   projects: [
     {title:"AI Engineering Tutor",category:"AI & NLP",icon:"brain",description:"A single-agent LLM-based tutor designed for undergraduate engineering education. It explains engineering concepts in simple language and guides students through technical problems step by step.",tools:["LLM","AI in Education","Engineering Education"],image:"",url:"",code:"",repo:"https://github.com/InamKhan65/AI-Engineering-tutor",wholeCardLink:true},
