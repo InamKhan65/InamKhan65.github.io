@@ -62,6 +62,11 @@ window.SITE = {
 ],
   experience: [
    {
+      {period:"Aug 2026 – Present",
+      title:"Graduate Research Assistant",
+      place:"Beijing Institute of Technology · Beijing, China",
+      details:"Currently working on AI-powered tutoring agents and intelligent educational systems. Developing LLM-based agents to support personalized learning, explain engineering concepts, and guide students through step-by-step problem-solving."},
+      
     period:"Sep 2024 – Present",
     title:"Research Assistant",
     place:"Beijing Institute of Technology · Beijing, China",
