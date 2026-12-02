@@ -12,7 +12,7 @@ window.SITE = {
   alternateEmail: "191265@icp.edu.pk",
   phone: "+86 188 1303 5892", // To hide this publicly, set phone: ""
   location: "Beijing, China ",
-  cv: "assets/Inam_Ullah_CV.pdf",
+  cv: "assets/INAM ULLAH CV.pdf",
   cvAvailable: true,
   github: "https://github.com/InamKhan65",
   linkedin: "https://www.linkedin.com/in/inam-khan-170445272/",
