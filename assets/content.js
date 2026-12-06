@@ -113,7 +113,8 @@ skillGroups: [
   ],
   awards: [
     {year:"2024–2026",title:"Chinese Government Scholarship (CSC)",source:"China",description:"Fully funded scholarship for master's studies at Beijing Institute of Technology."},
-    {year:"2019–2023",title:"Ehsaas Scholarship",source:"Pakistan",description:"Fully funded undergraduate scholarship."},
+    {year:"2019–2023",title:"HEC Scholarship",source:"Pakistan",description:"Fully funded undergraduate scholarship."},
+     {year:"2025",title:"Distinguished Student Of the year",source:"China",description:"I was awarded the honorary title of 'Distinguished Student of the Year 2025' in recognition of my outstanding academic performance."},
     {year:"2023",title:"Silver Medalist",source:"Islamia College University Peshawar",description:"Bachelor's cohort 2019–2023."},
     {year:"2023",title:"BS Final Year Project Funding",source:"IGNITE, Pakistan",description:"Final-year project received support through IGNITE."},
     {year:"",title:"Prime Minister's Laptop Scheme",source:"Pakistan",description:"Awarded a laptop under the national scheme."}
