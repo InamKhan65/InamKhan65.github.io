@@ -41,7 +41,7 @@ window.SITE = {
   {
     period: "Sep 2024 – Jul 2026",
     title: "MS, Computer Science and Technology",
-    place: "Beijing Institute of Technology · Beijing, China",
+    place: "Beijing Institute of Technology · Beijing, China (QS: 239)",
     gpa: "3.70/4.00",
     thesis: "Design and Evaluation of an AI-Based Real-Time Customer Support Agent",
     supervisorName: "Professor Zhao Fengnian",
